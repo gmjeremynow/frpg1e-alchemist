@@ -1,4 +1,4 @@
-# Alchemist (Dragon #49) for 1e FRPG, v0.2.0
+# Alchemist (Dragon #49) for 1e FRPG, v0.2.1
 
 An optional class module for the 1e FRPG system for Foundry VTT (system 0.37.0 or later). It adds the alchemist: a lawful kind of magic-user who makes potions and poisons, identifies and analyzes potions, and casts a small list of spells of his or her own. The article makes alchemists non-player characters only, met in towns or hired as henchmen. Turn the module on or off in Manage Modules.
 

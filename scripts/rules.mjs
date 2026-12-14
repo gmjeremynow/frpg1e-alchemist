@@ -88,7 +88,7 @@ export const MU_EQUIVALENT = [[11, 12, 8], [13, 14, 9], [15, 16, 10], [17, Infin
 
 export function classDef() {
   return {
-    label: "Alchemist (Dragon #49)", source: "Dragon #49", src: "Dragon #49", as: "magicuser",
+    label: "Alchemist", source: "Dragon #49", src: "Dragon #49", as: "magicuser",
     hitDie: 4, firstDice: 1, maxHD: 7, afterHP: 0, matrix: "magicuser", save: "magicuser",
     fighterCon: false, nonProf: -5, maxLevel: MAX_LEVEL,
     levelHD,
